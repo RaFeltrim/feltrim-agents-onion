@@ -25,6 +25,16 @@
 
 ---
 
+## 📌 Status do projeto
+
+> **Este repositório público é a referência da arquitetura Onion do Feltrim Agents** (4 camadas, contratos, casos de uso e suíte QA). O desenvolvimento ativo foi consolidado em um repositório privado, que concentra a evolução mais recente do framework — por isso, este snapshot público pode ficar atrás da versão em uso e não deve ser tratado como a fonte canônica do estado atual.
+>
+> O que está aqui continua válido como estudo e portfólio da arquitetura: domínio isolado, portas/contratos, adaptadores e governança. Novidades são publicadas neste repositório quando fazem sentido como referência pública.
+>
+> **Testes (local, sem CI neste repositório):** `node tests/rafael_qa_suite.js` — no Windows, também via `.\test.cmd`.
+
+---
+
 ## ⚡ Quick Commands da Pasta Onion
 
 Estando dentro da pasta `feltrim-agents-onion/`, todos os atalhos operacionais estão prontos:
